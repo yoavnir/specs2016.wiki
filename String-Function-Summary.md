@@ -6,10 +6,10 @@ So, without further ado, here's the list of functions that work on the current r
 |function|what it does|equivalent with string arg|
 |--------|------------|--------------------------|
 | record() | returns the entire record | n/a |
-| wordcount() | returns count of words | - |
-| wordstart(i) | returns the starting position of the _i_-th word | - |
+| wordcount() | returns count of words | words() |
+| wordstart(i) | returns the starting position of the _i_-th word | wordindex() |
 | wordend(i) | returns the ending position of the _i_-th word | - |
-| wordlen(i) | returns the length of the _i_-th word | - |
+| wordlen(i) | returns the length of the _i_-th word | wordlength() |
 | word(i) | returns the _i_-th word | - |
 | wordrange(i,j) | returns a substring of the record starting with the _i_-th word and ending with the _j_-th | - |
 | fieldcount() | returns count of fields | - |
@@ -19,3 +19,8 @@ So, without further ado, here's the list of functions that work on the current r
 | field(i) | returns the _i_-th field | - |
 | fieldrange(i,j) | returns a substring of the record starting with the _i_-th field and ending with the _j_-th | - |
 | range(i,j) | returns a substring of the record starting with the _i_-th character and ending with the _j_-th | - |
+| wordwith(substr) | returns a word that contains the substring _substr_ | - |
+| wordwithidx(substr) | returns the index of a word that contains the substring _substr_ | - |
+| fieldwith(substr) | returns a field that contains the substring _substr_ | - |
+| fieldwithidx(substr) | returns the index of a field that contains the substring _substr_ | - |
+| xrange(i,j) | Returns a string composed of all the characters between _i_ and _j_ inclusive | How is this different from range? |
