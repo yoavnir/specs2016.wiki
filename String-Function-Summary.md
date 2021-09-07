@@ -23,4 +23,4 @@ So, without further ado, here's the list of functions that work on the current r
 | wordwithidx(substr) | returns the index of a word that contains the substring _substr_ | - |
 | fieldwith(substr) | returns a field that contains the substring _substr_ | - |
 | fieldwithidx(substr) | returns the index of a field that contains the substring _substr_ | - |
-| xrange(i,j) | Returns a string composed of all the characters between _i_ and _j_ inclusive | How is this different from range? |
+| xrange(s,e) | Returns a string composed of all the characters in the string between _s_ and _e_ inclusive | - |
