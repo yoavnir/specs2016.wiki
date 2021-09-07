@@ -1,0 +1,21 @@
+This page lists the two kinds of string functions: those that process the current record, and those that process an input string.
+
+One of the goals of version 0.9 is to reduce duplication by making string functions that accept an input string, treat an elided input string as though it gets the current record, so if `length(s)` returns the length of the string `s`, then `length()` with the first and only argument elided will return the length of the current record, just as if it defaults to `length(record()))`.
+
+So, without further ado, here's the list of functions that work on the current record:
+|function|what it does|equivalent with string arg|
+|--------|------------|--------------------------|
+| record() | returns the entire record | n/a |
+| wordcount() | returns count of words | - |
+| wordstart(i) | returns the starting position of the _i_-th word | - |
+| wordend(i) | returns the ending position of the _i_-th word | - |
+| wordlen(i) | returns the length of the _i_-th word | - |
+| word(i) | returns the _i_-th word | - |
+| wordrange(i,j) | returns a substring of the record starting with the _i_-th word and ending with the _j_-th | - |
+| fieldcount() | returns count of fields | - |
+| fieldstart(i) | returns the starting position of the _i_-th field | - |
+| fieldend(i) | returns the ending position of the _i_-th field | - |
+| fieldlen(i) | returns the length of the _i_-th field | - |
+| field(i) | returns the _i_-th field | - |
+| fieldrange(i,j) | returns a substring of the record starting with the _i_-th field and ending with the _j_-th | - |
+| range(i,j) | returns a substring of the record starting with the _i_-th character and ending with the _j_-th | - |
