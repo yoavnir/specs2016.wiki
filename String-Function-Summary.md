@@ -24,3 +24,12 @@ So, without further ado, here's the list of functions that work on the current r
 | fieldwith(substr) | returns a field that contains the substring _substr_ | - |
 | fieldwithidx(substr) | returns the index of a field that contains the substring _substr_ | - |
 | xrange(s,e) | Returns a string composed of all the characters in the string between _s_ and _e_ inclusive | - |
+
+Functions that work on an input string:
+|Function|What it does|Default for `str`|Equivalent|
+|--------|------------|-----------------|----------|
+| substr(str,start,length) | returns a substring of str | current record | - |
+| pos(needle,str) | returns position of needle within str | current record | - |
+| lastpos(needle,str) | returns the last position of needle within str | current record | - |
+| includes(str, needle...) | returns TRUE if str contains _any_ needle | current record | - |
+| includesall(str, needle...) | returns TRUE if str contains _all_ needles | current record | - |
