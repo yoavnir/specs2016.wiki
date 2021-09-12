@@ -33,3 +33,20 @@ Functions that work on an input string:
 | lastpos(needle,str) | returns the last position of needle within str | current record | - |
 | includes(str, needle...) | returns TRUE if str contains _any_ needle | current record | - |
 | includesall(str, needle...) | returns TRUE if str contains _all_ needles | current record | - |
+| rmatch / rsearch / rreplace | regular expression thingie | current record | - |
+| left / right / center | a more specialized substr | current record | - |
+| x2d / d2x / x2ch / c2x | conversion | may not be elided | - |
+| ucase / lcase / bswap | conversion | may not be elided | - |
+| substitute(str, needle,subst,[max]) | in-string substitution | may not be elided | - |
+| sfield(str,n,[sep]) | extracts the _n_-th field of str | may not be elided | field |
+| sword(str,n,[sep]) | extracts the _n_-th word of str | may not be elided | word |
+| lvalue / rvalue(str,[sep]) | left/right part of str separated by sep | may not be elided | - |
+| abbrev(str,s,len) | returns TRUE if s is an abbreviation of str | may not be elided | - |
+| compare(s1,s2,pad) | returns index of first mismatched character | may not be elided | - |
+| copies(str,n) | returns _n_ copies of str | may not be elided | - |
+| delstr/delword(str,start,[length]) | deletes a part of the middle of the string | may not be elided | - |
+| find(str,phrase) | returns word number of first occurence of phrase | may not be elided | - |
+| index(str,needle) | returns index of first occurence of needle in str | may not be elided | - |
+| insert(str,target,pos,len,pad) | returns string str with target inserted in the middle | may not be elided | - |
+| justify/overlay/reverse | what it says | may not be elided | - |
+ 
