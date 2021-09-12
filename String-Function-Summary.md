@@ -23,7 +23,6 @@ So, without further ado, here's the list of functions that work on the current r
 | wordwithidx(substr) | returns the index of a word that contains the substring _substr_ | - |
 | fieldwith(substr) | returns a field that contains the substring _substr_ | - |
 | fieldwithidx(substr) | returns the index of a field that contains the substring _substr_ | - |
-| xrange(s,e) | Returns a string composed of all the characters in the string between _s_ and _e_ inclusive | - |
 
 Functions that work on an input string:
 |Function|What it does|Default for `str`|Equivalent|
@@ -49,4 +48,17 @@ Functions that work on an input string:
 | index(str,needle) | returns index of first occurence of needle in str | may not be elided | - |
 | insert(str,target,pos,len,pad) | returns string str with target inserted in the middle | may not be elided | - |
 | justify/overlay/reverse | what it says | may not be elided | - |
+
+Other functions that may require their string argument to default to the current record:
+* space
+* strip
+* subword (similar to wordrange?)
+* translate
+* verify
+* wordindex (like wordstart)
+* wordlength (like wordlen)
+* wordpos
+* words (like wordcount)
+* countocc (already defaults to current record)
+
  
