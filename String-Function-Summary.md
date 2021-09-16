@@ -63,4 +63,4 @@ Other functions that may require their string argument to default to the current
 * words (like wordcount)
 * countocc (already defaults to current record)
 
- 
+NOTE: `sword(s,i)` seems to do what `word(s,i)` does in **CMS Pipelines**.  Perhaps we wish to eliminate `sword` (and `sfield`) and harmonize with the way it's done there? 
