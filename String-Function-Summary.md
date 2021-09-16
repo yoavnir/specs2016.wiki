@@ -49,6 +49,7 @@ Functions that work on an input string:
 | insert(str,target,pos,len,pad) | returns string str with target inserted in the middle | may not be elided | - |
 | justify/overlay/reverse | what it says | may not be elided | - |
 | length(s) | returns the length of the string _s_ | may not be elided | - |
+| words(s) | returns the number of words in the string _s_ | may not be elided | - |
 
 Other functions that may require their string argument to default to the current record:
 * space
